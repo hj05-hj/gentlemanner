@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>젠틀매너 | Gentle Manner</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Pretendard, Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #222;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+      url('https://images.unsplash.com/photo-1520975916090-3105956dac38');
+      background-size: cover;
+      background-position: center;
+      height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    .section {
+      padding: 60px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .section h3 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 40px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    .card h4 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+    .card p {
+      font-size: 14px;
+      color: #666;
+    }
+    .about {
+      background: #fff;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+      line-height: 1.8;
+    }
+    footer {
+      background: #111;
+      color: #bbb;
+      padding: 30px 40px;
+      text-align: center;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GENTLE MANNER</h1>
+  <nav>
+    <a href="#">홈</a>
+    <a href="#products">상품</a>
+    <a href="#about">회사소개</a>
+    <a href="#contact">문의</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>젠틀한 선택, 젠틀매너</h2>
+    <p>향수 · 선글라스 · 모자 · 패션 안경 · 손목시계 도매 전문</p>
+  </div>
+</section>
+
+<section class="section" id="products">
+  <h3>취급 상품</h3>
+  <div class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f" />
+      <h4>향수</h4>
+      <p>트렌디한 니치 & 데일리 향수</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083" />
+      <h4>선글라스</h4>
+      <p>UV 차단 & 감각적인 디자인</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520975682031-a8d1f7c1c4f8" />
+      <h4>모자</h4>
+      <p>캐주얼부터 스트릿까지</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1516715094483-75da7dee9758" />
+      <h4>패션 안경</h4>
+      <p>스타일을 완성하는 포인트 아이템</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" />
+      <h4>손목시계</h4>
+      <p>클래식 & 모던 워치 컬렉션</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h3>회사 소개</h3>
+  <div class="about">
+    <strong>젠틀매너(Gentle Manner)</strong>는 감각적인 패션 잡화 도매 브랜드로<br><br>
+    향수, 선글라스, 모자, 패션 안경, 손목시계를 합리적인 가격과 안정적인 공급으로 제공합니다.<br><br>
+    젠틀한 품질, 젠틀한 거래.<br>
+    그것이 젠틀매너의 기준입니다.
+  </div>
+</section>
+
+<footer id="contact">
+  <p>
+    © 2026 GENTLE MANNER<br>
+    도매 문의: 010-0000-0000 | 이메일: gentlemanner@business.com
+  </p>
+</footer>
+
+</body>
+</html>
